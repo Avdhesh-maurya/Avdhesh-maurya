@@ -51,21 +51,26 @@
 ### 📂 Featured Projects
 - 📚 [Online Book Store](https://github.com/Avdhesh-maurya/online-book-store) – Buy & manage books online (Django + PostgreSQL)  
 - 🎯 [Online Quiz App](https://github.com/Avdhesh-maurya/online-quiz-web-application) – A Django-based quiz platform with categories & scoring  
-- 🎵 [Spotify Clone](https://github.com/Avdhesh-maurya/spotify-clone) – Music streaming app with playlists & player UI (React + API)  
-- 🌦 [Weather App](https://github.com/Avdhesh-maurya/weather-app) – Fetch live weather data with API (Python + Django)  
-- 🛒 [Myntra Clone](https://github.com/Avdhesh-maurya/myntra-clone) – Fashion e-commerce site clone with cart & checkout system  
-- 🌐 [Personal Portfolio](https://github.com/Avdhesh-maurya/portfolio) – A modern responsive portfolio website to showcase projects  
-- 📂 [Sidebar Project](https://github.com/Avdhesh-maurya/sidebar) – A responsive sidebar navigation for web apps  
+- 🎵 [Spotify Clone](https://github.com/Avdhesh-maurya/Spotify) – Music streaming app with playlists & player UI (React + API)  
+- 🌦 [Weather App](https://github.com/Avdhesh-maurya/Weather-App) – Fetch live weather data with API (Python + Django)  
+- 🛒 [Myntra Clone](https://github.com/Avdhesh-maurya/Myntra_clone_websitehtml-css) – Fashion e-commerce site clone with cart & checkout system  
+- 🌐 [Personal Portfolio](https://github.com/Avdhesh-maurya/Portfolio) – A modern responsive portfolio website to showcase projects  
+- 📂 [Sidebar Project](https://github.com/Avdhesh-maurya/Minimal-Sidebar-Design) – A responsive sidebar navigation for web apps  
 
 ---
 
 ### 🌐 Connect with Me
 <p align="center">
   <a href="https://linkedin.com/in/avdhesh-kumar07"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/></a>
-  <a href="mailto:akah8887@example.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://Avdhesh.pythonanywhere.com"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="mailto:avdheshkumar80k@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://avdheshportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 </p>
 
 ---
+
+- 💼 LinkedIn: [linkedin.com/in/avdhesh-kumar07](https://linkedin.com/in/avdhesh-kumar07)
+- 📧 Email: [avdheshkumar80k@gmail.com](mailto:avdheshkumar80k@gmail.com)
+- 🌐 Portfolio: [avdheshportfolio.vercel.app](https://avdheshportfolio.vercel.app/)
+- 🐙 GitHub: [github.com/Avdhesh-maurya](https://github.com/Avdhesh-maurya)
 
 ⭐ *“Code. Learn. Build. Repeat.”*
